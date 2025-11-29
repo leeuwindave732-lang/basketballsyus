@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hoop Kicks - Premium Basketball Shoes & Gear</title>
+  <meta name="description" content="Discover premium basketball shoes from top brands like Nike, Adidas, Jordan, and more. Elevate your game with high-performance footwear and gear." />
+  <meta name="keywords" content="basketball shoes, sneakers, Nike, Adidas, Jordan, Puma, Under Armour, sports footwear, athletic gear" />
+  <meta name="author" content="Hoop Kicks" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoopkicks.com/" />
+  <meta property="og:title" content="Hoop Kicks - Premium Basketball Shoes & Gear" />
+  <meta property="og:description" content="Discover premium basketball shoes from top brands. Elevate your game with high-performance footwear." />
+  <meta property="og:image" content="https://hoopkicks.com/images/airforce.jpg" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://hoopkicks.com/" />
+  <meta property="twitter:title" content="Hoop Kicks - Premium Basketball Shoes & Gear" />
+  <meta property="twitter:description" content="Discover premium basketball shoes from top brands. Elevate your game with high-performance footwear." />
+  <meta property="twitter:image" content="https://hoopkicks.com/images/airforce.jpg" />
+
+  <!-- Google fonts: Playfair Display for headings, Inter for body -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- Responsiveness CSS -->
+  <link href="responsiveness.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#projects" class="skip-link">Skip to shoe collection</a>
+  <a href="#contact" class="skip-link">Skip to contact form</a>
+
+  <div class="container">
+    <header class="nav">
+      <div class="nav__logo brand">
+        <div class="logo">HK</div>
+        <div>
+          <div style="font-size:24px">Hoop Kicks</div>
+          <div style="font-size:20px;color:var(--muted)">Shoes & Gear</div>
+        </div>
+      </div>
+
+      <nav class="nav__menu desktop" aria-label="Primary navigation">
+        <ul class="nav__list">
+          <li><a href="#projects" class="nav__link" style="color:var(--muted)">Work</a></li>
+          <li><a href="#about" class="nav__link" style="color:var(--muted)">About</a></li>
+          <li><a href="#contact" class="nav__link" style="color:var(--muted)">Contact</a></li>
+          <li><a class="cta nav__link" href="#contact">Get in touch</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav__toggle mobile-toggle" onclick="toggleMenu()" aria-label="Toggle menu">☰</button>
+
+      <!-- optional mobile menu -->
+      <div id="mobileMenu" style="display:none;">
+        <a href="#projects">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main id="main-content" class="hero">
+      <section>
+        <div class="eyebrow">Shoes</div>
+        <h1>Elevate Your Game with Premium Basketball Shoes</h1>
+        <p class="lead">Discover the latest in basketball footwear, featuring top brands, innovative designs, and gear to take your performance to the next level. Explore our curated collection of high-performance sneakers.</p>
+
+        <div class="actions">
+          <a class="btn-primary" href="#projects">Explore projects</a>
+          <a class="btn-ghost" href="#about">Our approach</a>
+        </div>
+
+        <div style="margin-top:28px; display:flex; gap:18px; color:var(--muted);">
+          <div>
+            <div style="font-weight:700">501+</div>
+            <div style="font-size:13px">Shoes</div>
+          </div>
+          <div>
+            <div style="font-weight:700">10</div>
+            <div style="font-size:13px">Brands</div>
+          </div>
+          <div>
+            <div style="font-weight:700">2020</div>
+            <div style="font-size:13px">Founded</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="collage-wrap" aria-hidden="true">
+          <div class="collage-card"></div>
+          <div class="collage-grid">
+            <div class="tile t1"><img src="images/airforce.jpg" alt="basketball shoes"></div>
+            <div class="tile t2"><img src="images/lebron.jpg" alt="sneakers"></div>
+            <div class="tile t3"><img src="images/kobe.jpg" alt="basketball court"></div>
+            <div class="tile t4"><img src="images/jordanretro.jpg" alt="athletic shoes"></div>
+            <div class="tile t5"><img src="images/kyrie.jpg" alt="basketball gear"></div>
+            <div class="t6">
+              <div class="meta">
+                <div class="muted">Limited series</div>
+                <div style="font-family:'Playfair Display', serif; font-size:18px; margin-top:6px">The Slam Dunk Collection</div>
+                <div style="font-size:13px; color:var(--muted); margin-top:6px">A small run — handcrafted, small-batch design language.</div>
+              </div>
+              <div><a class="explore-btn" href="#collection">Explore</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section id="projects" class="projects">
+      <h2 style="font-family:'Playfair Display', serif; font-size:24px; margin:10px 0;">Shoe Collection!!!</h2>
+      <div class="search-container" style="margin-bottom:20px;">
+        <input type="text" id="shoeSearch" placeholder="Search shoes..." style="width:100%; max-width:400px; padding:12px; border:1px solid #e6e7eb; border-radius:8px; font-size:16px;">
+      </div>
+      <div class="grid" role="list">
+        <article class="card fade-in" role="listitem">
+          <img src="images/airforce.jpg" alt="Air Force 1">
+          <h3>Air Force 1</h3>
+          <p>Iconic basketball sneakers with timeless style and comfort.</p>
+          <div class="price">$120</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/lebron.jpg" alt="LeBron Shoes">
+          <h3>LeBron Shoes</h3>
+          <p>High-performance footwear designed for agility and power.</p>
+          <div class="price">$180</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/kobe.jpg" alt="Kobe Collection">
+          <h3>Kobe Collection</h3>
+          <p>Legendary shoes inspired by the Black Mamba's legacy.</p>
+          <div class="price">$200</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/jordanretro.jpg" alt="Jordan Retro">
+          <h3>Jordan Retro</h3>
+          <p>Classic designs with modern performance for the court.</p>
+          <div class="price">$220</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/kyrie.jpg" alt="Nike Kyrie">
+          <h3>Nike Kyrie</h3>
+          <p>Innovative cushioning and support for explosive moves.</p>
+          <div class="price">$190</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/harden.jpg" alt="Adidas Harden">
+          <h3>Adidas Harden</h3>
+          <p>Engineered for speed and precision on the hardwood.</p>
+          <div class="price">$170</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/kd.jpg" alt="Nike KD">
+          <h3>Nike KD</h3>
+          <p>Versatile and powerful footwear for the modern athlete.</p>
+          <div class="price">$160</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/clyde.jpg" alt="Puma Clyde">
+          <h3>Puma Clyde</h3>
+          <p>Retro style meets contemporary comfort and durability.</p>
+          <div class="price">$140</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+
+        <article class="card fade-in" role="listitem">
+          <img src="images/curry.jpg" alt="Under Armour Curry">
+          <h3>Under Armour Curry</h3>
+          <p>Lightweight and responsive for unmatched agility.</p>
+          <div class="price">$150</div>
+          <button class="shop-btn">Shop Now</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="brands" class="brands" style="margin-top:36px; text-align:center;">
+      <h2 style="font-family:'Playfair Display', serif; font-size:28px; margin:10px 0;">Featured Brands</h2>
+      <div style="display:flex; justify-content:center; gap:40px; flex-wrap:wrap; margin-top:20px;">
+        <img src="images/nike.png" alt="Nike" style="width:80px; height:80px; border-radius:12px; transition: transform 0.3s ease, box-shadow 0.3s ease; cursor:pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.1)'">
+        <img src="images/jordan.png" alt="Jordan" style="width:80px; height:80px; border-radius:12px; transition: transform 0.3s ease, box-shadow 0.3s ease; cursor:pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.1)'">
+        <img src="images/adidas.png" alt="Adidas" style="width:80px; height:80px; border-radius:12px; transition: transform 0.3s ease, box-shadow 0.3s ease; cursor:pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.1)'">
+        <img src="images/puma.png" alt="Puma" style="width:80px; height:80px; border-radius:12px; transition: transform 0.3s ease, box-shadow 0.3s ease; cursor:pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.1)'">
+        <img src="images/underarmor.png" alt="Under Armour" style="width:80px; height:80px; border-radius:12px; transition: transform 0.3s ease, box-shadow 0.3s ease; cursor:pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" onmouseover="this.style.transform='scale(1.1)'; this.style.boxShadow='0 8px 20px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.1)'">
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials" style="margin-top:36px;">
+      <h2 style="font-family:'Playfair Display', serif; font-size:28px; margin:10px 0; text-align:center;">Customer Testimonials</h2>
+      <div style="display:grid; grid-template-columns: repeat(3,1fr); gap:18px; margin-top:20px;">
+        <div style="background:white; border-radius:16px; padding:20px; box-shadow: 0 8px 20px rgba(2,6,23,0.04); text-align:center;">
+          <p style="color:var(--muted); font-style:italic;">"These shoes transformed my game! Unmatched comfort and style."</p>
+          <div style="font-weight:700; margin-top:10px;">Alex Johnson</div>
+        </div>
+        <div style="background:white; border-radius:16px; padding:20px; box-shadow: 0 8px 20px rgba(2,6,23,0.04); text-align:center;">
+          <p style="color:var(--muted); font-style:italic;">"Best investment for any basketball player. Highly recommend!"</p>
+          <div style="font-weight:700; margin-top:10px;">Maria Garcia</div>
+        </div>
+        <div style="background:white; border-radius:16px; padding:20px; box-shadow: 0 8px 20px rgba(2,6,23,0.04); text-align:center;">
+          <p style="color:var(--muted); font-style:italic;">"Quality and performance that exceeds expectations."</p>
+          <div style="font-weight:700; margin-top:10px;">Chris Lee</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about" style="margin-top:36px; display:grid; grid-template-columns: 1fr 1fr; gap:36px; align-items:center;">
+      <div>
+        <h2 style="font-family:'Playfair Display', serif; font-size:36px; margin:10px 0;">About Hoop Kicks</h2>
+        <p style="color:var(--muted); line-height:1.6;">At Hoop Kicks, we're passionate about connecting basketball enthusiasts with the finest footwear. Our curated selection features premium brands and innovative designs to elevate your performance on the court.</p>
+        <p style="color:var(--muted); line-height:1.6;">Founded in 2020, we've helped over 500 players find their perfect pair. Join our community of athletes who trust Hoop Kicks for quality, style, and performance.</p>
+      </div>
+      <div style="background:#f3f4f6; border-radius:16px; padding:40px; text-align:center;">
+        <img src="images/elevate.jpg" alt="Elevate Your Game" style="width:100%; height:200px; object-fit:cover; border-radius:12px; margin-bottom:20px;">
+        <div style="font-size:48px; color:var(--accent-2); margin-bottom:10px;">🏀</div>
+        <div style="font-weight:700; font-size:18px;">Elevate Your Game</div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" style="margin-top:36px;">
+      <h2 style="font-family:'Playfair Display', serif; font-size:28px; margin:10px 0; text-align:center;">Get in Touch</h2>
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:36px; margin-top:20px;">
+        <form style="background:white; border-radius:16px; padding:30px; box-shadow: 0 8px 20px rgba(2,6,23,0.04);">
+          <div style="margin-bottom:20px;">
+            <label style="display:block; margin-bottom:5px; font-weight:600;">Name</label>
+            <input type="text" style="width:100%; padding:10px; border:1px solid #e6e7eb; border-radius:8px; font-size:14px;">
+          </div>
+          <div style="margin-bottom:20px;">
+            <label style="display:block; margin-bottom:5px; font-weight:600;">Email</label>
+            <input type="email" style="width:100%; padding:10px; border:1px solid #e6e7eb; border-radius:8px; font-size:14px;">
+          </div>
+          <div style="margin-bottom:20px;">
+            <label style="display:block; margin-bottom:5px; font-weight:600;">Message</label>
+            <textarea style="width:100%; padding:10px; border:1px solid #e6e7eb; border-radius:8px; font-size:14px; min-height:100px;"></textarea>
+          </div>
+          <button type="submit" style="background:var(--accent); color:white; padding:12px 24px; border:none; border-radius:8px; font-weight:700; cursor:pointer;">Send Message</button>
+        </form>
+        <div style="background:#f3f4f6; border-radius:16px; padding:30px;">
+          <h3 style="margin-top:0;">Contact Information</h3>
+          <p style="color:var(--muted); margin:10px 0;"><strong>Email:</strong> info@hoopkicks.com</p>
+          <p style="color:var(--muted); margin:10px 0;"><strong>Phone:</strong> (555) 123-4567</p>
+          <p style="color:var(--muted); margin:10px 0;"><strong>Address:</strong> 123 Court Street, Basketball City, BC 12345</p>
+          <div style="margin-top:20px;">
+            <h4>Follow Us</h4>
+            <div style="display:flex; gap:10px;">
+              <img src="images/facebook.png" alt="Facebook" style="width:40px; height:40px; border-radius:50%; transition: transform 0.3s ease; cursor:pointer;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+              <img src="images/twitter.png" alt="Twitter" style="width:40px; height:40px; border-radius:50%; transition: transform 0.3s ease; cursor:pointer;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+              <img src="images/instagram.png" alt="Instagram" style="width:40px; height:40px; border-radius:50%; transition: transform 0.3s ease; cursor:pointer;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+              <img src="images/youtube.png" alt="YouTube" style="width:40px; height:40px; border-radius:50%; transition: transform 0.3s ease; cursor:pointer;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="newsletter" style="margin-top:36px; background:linear-gradient(135deg,#0ea5a6,#06b6d4); border-radius:16px; padding:40px; text-align:center; color:white;">
+      <h2 style="font-family:'Playfair Display', serif; font-size:28px; margin:10px 0;">Stay Updated</h2>
+      <p style="margin:10px 0; opacity:0.9;">Subscribe to our newsletter for the latest shoe releases and exclusive offers.</p>
+      <div style="display:flex; gap:10px; justify-content:center; margin-top:20px; flex-wrap:wrap;">
+        <input type="email" placeholder="Enter your email" style="padding:12px 16px; border:none; border-radius:8px; font-size:14px; min-width:250px;">
+        <button style="background:#0f172a; color:white; padding:12px 24px; border:none; border-radius:8px; font-weight:700; cursor:pointer;">Subscribe</button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Hoop Kicks</h4>
+          <p>Elevate your game with premium basketball shoes and gear.</p>
+          <div class="social-icons">
+            <img src="images/facebook.png" alt="Facebook" class="social-icon">
+            <img src="images/twitter.png" alt="Twitter" class="social-icon">
+            <img src="images/instagram.png" alt="Instagram" class="social-icon">
+            <img src="images/youtube.png" alt="YouTube" class="social-icon">
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <a href="#projects">Projects</a>
+          <a href="#brands">Brands</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+          <a href="#faq">FAQ</a>
+          <a href="#shipping">Shipping Info</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Hoop Kicks — Built by LeeuwinDev
+      </div>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
